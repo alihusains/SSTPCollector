@@ -5,19 +5,19 @@
             "Japan"
         ],
         [
-            "public-vpn-160.opengw.net",
-            "219.100.37.124",
-            "(public-vpn-08-12.vpngate.v4.open.ad.jp)"
+            "public-vpn-187.opengw.net",
+            "219.100.37.179",
+            "(public-vpn-12-03.vpngate.v4.open.ad.jp)"
         ],
         [
-            "161 sessions",
+            "130 sessions",
             "62 days",
-            "Total 9,090,002 users"
+            "Total 21,240,861 users"
         ],
         [
-            "215.96 Mbps",
+            "372.11 Mbps",
             "Ping: 9 ms",
-            "643,579.75 GB",
+            "1,052,294.55 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -28,13 +28,13 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=public-vpn-160.opengw.net&ip=219.100.37.124&tcp=443&udp=0&sid=1798211258080&hid=15094350",
+            "do_openvpn.aspx?fqdn=public-vpn-187.opengw.net&ip=219.100.37.179&tcp=443&udp=0&sid=1798231204117&hid=15134933",
             "OpenVPN",
             "TCP: 443"
         ],
         [
             "MS-SSTP",
-            "public-vpn-160.opengw.net"
+            "public-vpn-187.opengw.net"
         ],
         ""
     ],
@@ -44,19 +44,19 @@
             "Japan"
         ],
         [
-            "public-vpn-71.opengw.net",
-            "219.100.37.25",
-            "(public-vpn-02-09.vpngate.v4.open.ad.jp)"
+            "public-vpn-202.opengw.net",
+            "219.100.37.197",
+            "(public-vpn-13-05.vpngate.v4.open.ad.jp)"
         ],
         [
-            "89 sessions",
+            "103 sessions",
             "62 days",
-            "Total 13,362,642 users"
+            "Total 15,948,541 users"
         ],
         [
-            "303.73 Mbps",
-            "Ping: 21 ms",
-            "690,361.67 GB",
+            "259.62 Mbps",
+            "Ping: 19 ms",
+            "926,895.25 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -67,13 +67,14 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=public-vpn-71.opengw.net&ip=219.100.37.25&tcp=443&udp=0&sid=1798211258080&hid=15094261",
+            "do_openvpn.aspx?fqdn=public-vpn-202.opengw.net&ip=219.100.37.197&tcp=443&udp=1195&sid=1798231204117&hid=15134949",
             "OpenVPN",
-            "TCP: 443"
+            "TCP: 443",
+            "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "public-vpn-71.opengw.net"
+            "public-vpn-202.opengw.net"
         ],
         ""
     ],
@@ -83,97 +84,682 @@
             "Japan"
         ],
         [
-            "public-vpn-185.opengw.net",
-            "219.100.37.193",
-            "(public-vpn-13-01.vpngate.v4.open.ad.jp)"
+            "public-vpn-68.opengw.net",
+            "219.100.37.17",
+            "(public-vpn-02-01.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "109 sessions",
+            "62 days",
+            "Total 13,812,185 users"
+        ],
+        [
+            "677.82 Mbps",
+            "Ping: 31 ms",
+            "826,707.04 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-68.opengw.net&ip=219.100.37.17&tcp=443&udp=0&sid=1798231204117&hid=15094256",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-68.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-236.opengw.net",
+            "219.100.37.191",
+            "(public-vpn-12-15.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "70 sessions",
+            "62 days",
+            "Total 1,458,478 users"
+        ],
+        [
+            "240.74 Mbps",
+            "Ping: 16 ms",
+            "82,496.43 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-236.opengw.net&ip=219.100.37.191&tcp=443&udp=0&sid=1798231204117&hid=24869680",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-236.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-211.opengw.net",
+            "219.100.37.168",
+            "(public-vpn-11-08.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "71 sessions",
+            "62 days",
+            "Total 7,381,676 users"
+        ],
+        [
+            "219.64 Mbps",
+            "Ping: 14 ms",
+            "364,131.69 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-211.opengw.net&ip=219.100.37.168&tcp=443&udp=0&sid=1798231204117&hid=15134958",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-211.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-139.opengw.net",
+            "219.100.37.105",
+            "(public-vpn-07-09.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "80 sessions",
+            "62 days",
+            "Total 13,864,092 users"
+        ],
+        [
+            "192.37 Mbps",
+            "Ping: 13 ms",
+            "698,872.48 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-139.opengw.net&ip=219.100.37.105&tcp=443&udp=0&sid=1798231204117&hid=15094329",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-139.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-154.opengw.net",
+            "219.100.37.121",
+            "(public-vpn-08-09.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "95 sessions",
+            "62 days",
+            "Total 13,953,865 users"
+        ],
+        [
+            "198.45 Mbps",
+            "Ping: 19 ms",
+            "783,717.24 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-154.opengw.net&ip=219.100.37.121&tcp=443&udp=0&sid=1798231204117&hid=15094344",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-154.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-163.opengw.net",
+            "219.100.37.126",
+            "(public-vpn-08-14.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "118 sessions",
+            "62 days",
+            "Total 14,621,412 users"
+        ],
+        [
+            "227.00 Mbps",
+            "Ping: 20 ms",
+            "802,341.65 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-163.opengw.net&ip=219.100.37.126&tcp=443&udp=0&sid=1798231204117&hid=15094354",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-163.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-158.opengw.net",
+            "219.100.37.123",
+            "(public-vpn-08-11.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "158 sessions",
+            "62 days",
+            "Total 10,642,437 users"
+        ],
+        [
+            "260.62 Mbps",
+            "Ping: 14 ms",
+            "630,751.56 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-158.opengw.net&ip=219.100.37.123&tcp=443&udp=0&sid=1798231204117&hid=15094348",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-158.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-42.opengw.net",
+            "219.100.37.6",
+            "(public-vpn-01-06.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "61 sessions",
+            "62 days",
+            "Total 12,923,925 users"
+        ],
+        [
+            "211.57 Mbps",
+            "Ping: 9 ms",
+            "762,719.88 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-42.opengw.net&ip=219.100.37.6&tcp=443&udp=0&sid=1798231204117&hid=15074627",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-42.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn665363301.opengw.net",
+            "126.214.226.73"
+        ],
+        [
+            "71 sessions",
+            "7 days",
+            "Total 377,319 users"
+        ],
+        [
+            "419.58 Mbps",
+            "Ping: 10 ms",
+            "56,070.18 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1838",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn665363301.opengw.net&ip=126.214.226.73&tcp=1838&udp=1436&sid=1798231204117&hid=21924780",
+            "OpenVPN",
+            "TCP: 1838",
+            "UDP: 1436"
+        ],
+        [
+            "MS-SSTP",
+            "vpn665363301.opengw.net:1838"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn106236784.opengw.net",
+            "203.76.85.171"
+        ],
+        [
+            "93 sessions",
+            "7 days",
+            "Total 21,231 users"
+        ],
+        [
+            "757.51 Mbps",
+            "Ping: 6 ms",
+            "3,531.28 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1475",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn106236784.opengw.net&ip=203.76.85.171&tcp=1475&udp=1195&sid=1798231204117&hid=27942324",
+            "OpenVPN",
+            "TCP: 1475",
+            "UDP: 1195"
+        ],
+        [
+            "MS-SSTP",
+            "vpn106236784.opengw.net:1475"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn761093832.opengw.net",
+            "121.102.145.28"
+        ],
+        [
+            "80 sessions",
+            "14 days",
+            "Total 153,101 users"
+        ],
+        [
+            "508.39 Mbps",
+            "Ping: 4 ms",
+            "12,535.27 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1958",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn761093832.opengw.net&ip=121.102.145.28&tcp=1958&udp=1954&sid=1798231204117&hid=27750432",
+            "OpenVPN",
+            "TCP: 1958",
+            "UDP: 1954"
+        ],
+        [
+            "MS-SSTP",
+            "vpn761093832.opengw.net:1958"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn947610909.opengw.net",
+            "126.235.87.202"
+        ],
+        [
+            "15 sessions",
+            "42 days",
+            "Total 22,706 users"
+        ],
+        [
+            "195.83 Mbps",
+            "Ping: 15 ms",
+            "8,509.28 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 5555",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn947610909.opengw.net&ip=126.235.87.202&tcp=5555&udp=0&sid=1798231204117&hid=27273589",
+            "OpenVPN",
+            "TCP: 5555"
+        ],
+        [
+            "MS-SSTP",
+            "vpn947610909.opengw.net:5555"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-204.opengw.net",
+            "219.100.37.181",
+            "(public-vpn-12-05.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "59 sessions",
+            "62 days",
+            "Total 10,017,755 users"
+        ],
+        [
+            "337.96 Mbps",
+            "Ping: 24 ms",
+            "520,215.11 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-204.opengw.net&ip=219.100.37.181&tcp=443&udp=0&sid=1798231204117&hid=15134951",
+            "OpenVPN",
+            "TCP: 443"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-204.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn507121601.opengw.net",
+            "211.63.219.212"
+        ],
+        [
+            "81 sessions",
+            "12 days",
+            "Total 153,467 users"
+        ],
+        [
+            "280.95 Mbps",
+            "Ping: 28 ms",
+            "15,840.61 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 995",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn507121601.opengw.net&ip=211.63.219.212&tcp=995&udp=1195&sid=1798231204117&hid=22065430",
+            "OpenVPN",
+            "TCP: 995",
+            "UDP: 1195"
+        ],
+        [
+            "MS-SSTP",
+            "vpn507121601.opengw.net:995"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn408435278.opengw.net",
+            "183.106.84.223"
+        ],
+        [
+            "86 sessions",
+            "27 days",
+            "Total 1,192,929 users"
+        ],
+        [
+            "424.09 Mbps",
+            "Ping: 27 ms",
+            "216,747.33 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1418",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn408435278.opengw.net&ip=183.106.84.223&tcp=1418&udp=1266&sid=1798231204117&hid=23532416",
+            "OpenVPN",
+            "TCP: 1418",
+            "UDP: 1266"
+        ],
+        [
+            "MS-SSTP",
+            "vpn408435278.opengw.net:1418"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-206.opengw.net",
+            "219.100.37.165",
+            "(public-vpn-11-05.vpngate.v4.open.ad.jp)"
+        ],
+        [
+            "82 sessions",
+            "62 days",
+            "Total 16,064,360 users"
+        ],
+        [
+            "386.42 Mbps",
+            "Ping: 14 ms",
+            "671,214.21 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=public-vpn-206.opengw.net&ip=219.100.37.165&tcp=443&udp=1195&sid=1798231204117&hid=15134953",
+            "OpenVPN",
+            "TCP: 443",
+            "UDP: 1195"
+        ],
+        [
+            "MS-SSTP",
+            "public-vpn-206.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn258961784.opengw.net",
+            "125.130.136.215"
+        ],
+        [
+            "77 sessions",
+            "7 days",
+            "Total 27,022 users"
+        ],
+        [
+            "377.41 Mbps",
+            "Ping: 28 ms",
+            "2,118.39 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1870",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn258961784.opengw.net&ip=125.130.136.215&tcp=1870&udp=1619&sid=1798231204117&hid=25297203",
+            "OpenVPN",
+            "TCP: 1870",
+            "UDP: 1619"
+        ],
+        [
+            "MS-SSTP",
+            "vpn258961784.opengw.net:1870"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "public-vpn-183.opengw.net",
+            "219.100.37.161",
+            "(public-vpn-11-01.vpngate.v4.open.ad.jp)"
         ],
         [
             "125 sessions",
             "62 days",
-            "Total 17,414,509 users"
+            "Total 15,638,672 users"
         ],
         [
-            "323.47 Mbps",
-            "Ping: 17 ms",
-            "1,181,919.90 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-185.opengw.net&ip=219.100.37.193&tcp=443&udp=0&sid=1798211258080&hid=15134931",
-            "OpenVPN",
-            "TCP: 443"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-185.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-133.opengw.net",
-            "219.100.37.91",
-            "(public-vpn-06-11.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "94 sessions",
-            "62 days",
-            "Total 13,809,116 users"
-        ],
-        [
-            "283.32 Mbps",
-            "Ping: 17 ms",
-            "730,063.87 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-133.opengw.net&ip=219.100.37.91&tcp=443&udp=0&sid=1798211258080&hid=15094323",
-            "OpenVPN",
-            "TCP: 443"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-133.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-198.opengw.net",
-            "219.100.37.178",
-            "(public-vpn-12-02.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "205 sessions",
-            "62 days",
-            "Total 16,156,827 users"
-        ],
-        [
-            "891.64 Mbps",
+            "370.99 Mbps",
             "Ping: 13 ms",
-            "819,563.72 GB",
+            "956,340.99 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -184,53 +770,13 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=public-vpn-198.opengw.net&ip=219.100.37.178&tcp=443&udp=1195&sid=1798211258080&hid=15134945",
-            "OpenVPN",
-            "TCP: 443",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-198.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-182.opengw.net",
-            "219.100.37.177",
-            "(public-vpn-12-01.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "159 sessions",
-            "62 days",
-            "Total 12,705,848 users"
-        ],
-        [
-            "949.48 Mbps",
-            "Ping: 27 ms",
-            "809,419.04 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-182.opengw.net&ip=219.100.37.177&tcp=443&udp=0&sid=1798211258080&hid=15134928",
+            "do_openvpn.aspx?fqdn=public-vpn-183.opengw.net&ip=219.100.37.161&tcp=443&udp=0&sid=1798231204117&hid=15134929",
             "OpenVPN",
             "TCP: 443"
         ],
         [
             "MS-SSTP",
-            "public-vpn-182.opengw.net"
+            "public-vpn-183.opengw.net"
         ],
         ""
     ],
@@ -240,391 +786,36 @@
             "Japan"
         ],
         [
-            "public-vpn-235.opengw.net",
-            "219.100.37.171",
-            "(public-vpn-11-11.vpngate.v4.open.ad.jp)"
+            "vpn983949836.opengw.net",
+            "113.154.84.113"
         ],
         [
-            "84 sessions",
-            "62 days",
-            "Total 1,457,167 users"
-        ],
-        [
-            "229.70 Mbps",
-            "Ping: 18 ms",
-            "137,016.73 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-235.opengw.net&ip=219.100.37.171&tcp=443&udp=0&sid=1798211258080&hid=24869653",
-            "OpenVPN",
-            "TCP: 443"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-235.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-196.opengw.net",
-            "219.100.37.194",
-            "(public-vpn-13-02.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "72 sessions",
-            "62 days",
-            "Total 9,740,926 users"
-        ],
-        [
-            "353.17 Mbps",
-            "Ping: 13 ms",
-            "551,428.08 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-196.opengw.net&ip=219.100.37.194&tcp=443&udp=0&sid=1798211258080&hid=15134943",
-            "OpenVPN",
-            "TCP: 443"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-196.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-105.opengw.net",
-            "219.100.37.85",
-            "(public-vpn-06-05.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "114 sessions",
-            "62 days",
-            "Total 13,534,142 users"
-        ],
-        [
-            "651.86 Mbps",
-            "Ping: 9 ms",
-            "687,999.57 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-105.opengw.net&ip=219.100.37.85&tcp=443&udp=0&sid=1798211258080&hid=15094295",
-            "OpenVPN",
-            "TCP: 443"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-105.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-53.opengw.net",
-            "219.100.37.225",
-            "(public-vpn-test1-01.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "21 sessions",
-            "62 days",
-            "Total 5,390,107 users"
-        ],
-        [
-            "267.40 Mbps",
-            "Ping: 12 ms",
-            "9,606.54 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-53.opengw.net&ip=219.100.37.225&tcp=443&udp=1195&sid=1798211258080&hid=15074638",
-            "OpenVPN",
-            "TCP: 443",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-53.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-201.opengw.net",
-            "219.100.37.212",
-            "(public-vpn-14-04.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "137 sessions",
-            "62 days",
-            "Total 16,326,776 users"
-        ],
-        [
-            "279.84 Mbps",
-            "Ping: 18 ms",
-            "841,476.13 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-201.opengw.net&ip=219.100.37.212&tcp=443&udp=1195&sid=1798211258080&hid=15134948",
-            "OpenVPN",
-            "TCP: 443",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-201.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-81.opengw.net",
-            "219.100.37.28",
-            "(public-vpn-02-12.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "106 sessions",
-            "62 days",
-            "Total 14,598,072 users"
-        ],
-        [
-            "233.97 Mbps",
-            "Ping: 10 ms",
-            "1,088,254.16 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-81.opengw.net&ip=219.100.37.28&tcp=443&udp=0&sid=1798211258080&hid=15094272",
-            "OpenVPN",
-            "TCP: 443"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-81.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-219.opengw.net",
-            "219.100.37.206",
-            "(public-vpn-13-14.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "237 sessions",
-            "62 days",
-            "Total 3,593,553 users"
-        ],
-        [
-            "209.26 Mbps",
-            "Ping: 9 ms",
-            "323,785.67 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-219.opengw.net&ip=219.100.37.206&tcp=443&udp=1195&sid=1798211258080&hid=24869517",
-            "OpenVPN",
-            "TCP: 443",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-219.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "public-vpn-79.opengw.net",
-            "219.100.37.27",
-            "(public-vpn-02-11.vpngate.v4.open.ad.jp)"
-        ],
-        [
-            "81 sessions",
-            "62 days",
-            "Total 12,028,836 users"
-        ],
-        [
-            "237.75 Mbps",
-            "Ping: 10 ms",
-            "696,247.72 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-79.opengw.net&ip=219.100.37.27&tcp=443&udp=1195&sid=1798211258080&hid=15094270",
-            "OpenVPN",
-            "TCP: 443",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-79.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn678504843.opengw.net",
-            "219.104.84.18"
-        ],
-        [
-            "96 sessions",
-            "9 days",
-            "Total 509,082 users"
-        ],
-        [
-            "316.07 Mbps",
-            "Ping: 2 ms",
-            "151,007.07 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1926",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn678504843.opengw.net&ip=219.104.84.18&tcp=1926&udp=1801&sid=1798211258080&hid=23171305",
-            "OpenVPN",
-            "TCP: 1926",
-            "UDP: 1801"
-        ],
-        [
-            "MS-SSTP",
-            "vpn678504843.opengw.net:1926"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn683539447.opengw.net",
-            "61.25.149.161"
-        ],
-        [
-            "79 sessions",
+            "49 sessions",
             "11 days",
-            "Total 871,706 users"
+            "Total 326,796 users"
         ],
         [
-            "72.12 Mbps",
-            "Ping: 13 ms",
-            "88,921.86 GB",
+            "25.33 Mbps",
+            "Ping: 10 ms",
+            "26,395.96 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1549",
+            "TCP: 1402",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn683539447.opengw.net&ip=61.25.149.161&tcp=1549&udp=1708&sid=1798211258080&hid=22968358",
+            "do_openvpn.aspx?fqdn=vpn983949836.opengw.net&ip=113.154.84.113&tcp=1402&udp=1991&sid=1798231204117&hid=23206194",
             "OpenVPN",
-            "TCP: 1549",
-            "UDP: 1708"
+            "TCP: 1402",
+            "UDP: 1991"
         ],
         [
             "MS-SSTP",
-            "vpn683539447.opengw.net:1549"
+            "vpn983949836.opengw.net:1402"
         ],
         ""
     ],
@@ -634,18 +825,18 @@
             "Korea Republic of"
         ],
         [
-            "vpn725821956.opengw.net",
-            "222.98.145.179"
+            "vpn400627339.opengw.net",
+            "211.195.255.166"
         ],
         [
-            "35 sessions",
-            "7 days",
-            "Total 37,984 users"
+            "57 sessions",
+            "12 days",
+            "Total 434,680 users"
         ],
         [
-            "135.26 Mbps",
-            "Ping: 30 ms",
-            "3,318.26 GB",
+            "361.68 Mbps",
+            "Ping: 34 ms",
+            "22,050.25 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -656,286 +847,14 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn725821956.opengw.net&ip=222.98.145.179&tcp=995&udp=1195&sid=1798211258080&hid=20650548",
+            "do_openvpn.aspx?fqdn=vpn400627339.opengw.net&ip=211.195.255.166&tcp=995&udp=1195&sid=1798231204117&hid=19865170",
             "OpenVPN",
             "TCP: 995",
             "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn725821956.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn678436306.opengw.net",
-            "121.103.60.56"
-        ],
-        [
-            "56 sessions",
-            "6 days",
-            "Total 314,111 users"
-        ],
-        [
-            "977.00 Mbps",
-            "Ping: 2 ms",
-            "92,703.54 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1348",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn678436306.opengw.net&ip=121.103.60.56&tcp=1348&udp=1893&sid=1798211258080&hid=19885564",
-            "OpenVPN",
-            "TCP: 1348",
-            "UDP: 1893"
-        ],
-        [
-            "MS-SSTP",
-            "vpn678436306.opengw.net:1348"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn313325973.opengw.net",
-            "119.195.5.247"
-        ],
-        [
-            "38 sessions",
-            "6 days",
-            "Total 68,323 users"
-        ],
-        [
-            "518.39 Mbps",
-            "Ping: 26 ms",
-            "7,747.98 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn313325973.opengw.net&ip=119.195.5.247&tcp=995&udp=1195&sid=1798211258080&hid=27380810",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn313325973.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn831866080.opengw.net",
-            "61.73.152.142"
-        ],
-        [
-            "75 sessions",
-            "6 days",
-            "Total 61,045 users"
-        ],
-        [
-            "669.46 Mbps",
-            "Ping: 31 ms",
-            "6,230.43 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn831866080.opengw.net&ip=61.73.152.142&tcp=995&udp=1195&sid=1798211258080&hid=27535428",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn831866080.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn394007501.opengw.net",
-            "106.168.67.207"
-        ],
-        [
-            "74 sessions",
-            "6 days",
-            "Total 635,388 users"
-        ],
-        [
-            "171.47 Mbps",
-            "Ping: 4 ms",
-            "82,367.01 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1903",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn394007501.opengw.net&ip=106.168.67.207&tcp=1903&udp=1899&sid=1798211258080&hid=24315587",
-            "OpenVPN",
-            "TCP: 1903",
-            "UDP: 1899"
-        ],
-        [
-            "MS-SSTP",
-            "vpn394007501.opengw.net:1903"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn375750715.opengw.net",
-            "126.79.239.4"
-        ],
-        [
-            "39 sessions",
-            "6 days",
-            "Total 42,489 users"
-        ],
-        [
-            "92.86 Mbps",
-            "Ping: 5 ms",
-            "2,013.19 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1541",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn375750715.opengw.net&ip=126.79.239.4&tcp=1541&udp=1292&sid=1798211258080&hid=25081954",
-            "OpenVPN",
-            "TCP: 1541",
-            "UDP: 1292"
-        ],
-        [
-            "MS-SSTP",
-            "vpn375750715.opengw.net:1541"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn715953533.opengw.net",
-            "118.42.53.222"
-        ],
-        [
-            "98 sessions",
-            "89 days",
-            "Total 165,785 users"
-        ],
-        [
-            "29.26 Mbps",
-            "Ping: 28 ms",
-            "27,204.11 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn715953533.opengw.net&ip=118.42.53.222&tcp=995&udp=1195&sid=1798211258080&hid=27162654",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn715953533.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "laud.opengw.net",
-            "115.179.206.241"
-        ],
-        [
-            "196 sessions",
-            "61 days",
-            "Total 2,323,595 users"
-        ],
-        [
-            "59.82 Mbps",
-            "Ping: 20 ms",
-            "380,837.17 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=laud.opengw.net&ip=115.179.206.241&tcp=443&udp=1194&sid=1798211258080&hid=24924454",
-            "OpenVPN",
-            "TCP: 443",
-            "UDP: 1194"
-        ],
-        [
-            "MS-SSTP",
-            "laud.opengw.net"
+            "vpn400627339.opengw.net:995"
         ],
         ""
     ],
@@ -949,14 +868,14 @@
             "49.48.207.212"
         ],
         [
-            "51 sessions",
+            "73 sessions",
             "5 days",
-            "Total 147,323 users"
+            "Total 147,562 users"
         ],
         [
             "555.12 Mbps",
             "Ping: 8 ms",
-            "31,047.79 GB",
+            "31,078.86 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -967,7 +886,7 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn444708912.opengw.net&ip=49.48.207.212&tcp=1289&udp=1807&sid=1798211258080&hid=25480574",
+            "do_openvpn.aspx?fqdn=vpn444708912.opengw.net&ip=49.48.207.212&tcp=1289&udp=1807&sid=1798231204117&hid=25480574",
             "OpenVPN",
             "TCP: 1289",
             "UDP: 1807"
@@ -984,36 +903,36 @@
             "Japan"
         ],
         [
-            "vpn105075797.opengw.net",
-            "112.69.10.38"
+            "laud.opengw.net",
+            "115.179.206.241",
+            "(115-179-206-241.east.xps.vectant.ne.jp)"
         ],
         [
-            "102 sessions",
-            "5 days",
-            "Total 392,589 users"
+            "206 sessions",
+            "61 days",
+            "Total 2,327,481 users"
         ],
         [
-            "304.59 Mbps",
-            "Ping: 2 ms",
-            "127,423.42 GB",
+            "344.17 Mbps",
+            "Ping: 14 ms",
+            "381,019.73 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1890",
-            "UDP: Supported"
+            "TCP: 443"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn105075797.opengw.net&ip=112.69.10.38&tcp=1890&udp=1494&sid=1798211258080&hid=18364688",
+            "do_openvpn.aspx?fqdn=laud.opengw.net&ip=115.179.206.241&tcp=443&udp=1194&sid=1798231204117&hid=24924454",
             "OpenVPN",
-            "TCP: 1890",
-            "UDP: 1494"
+            "TCP: 443",
+            "UDP: 1194"
         ],
         [
             "MS-SSTP",
-            "vpn105075797.opengw.net:1890"
+            "laud.opengw.net"
         ],
         ""
     ],
@@ -1023,76 +942,115 @@
             "Japan"
         ],
         [
-            "vpn578034962.opengw.net",
-            "133.218.25.217",
-            "(217.25.218.133.dy.bbexcite.jp)"
+            "public-vpn-67.opengw.net",
+            "219.100.37.84",
+            "(public-vpn-06-04.vpngate.v4.open.ad.jp)"
         ],
         [
-            "70 sessions",
-            "14 days",
-            "Total 640,488 users"
+            "86 sessions",
+            "62 days",
+            "Total 10,302,455 users"
         ],
         [
-            "180.66 Mbps",
-            "Ping: 139 ms",
-            "55,716.20 GB",
+            "495.01 Mbps",
+            "Ping: 9 ms",
+            "490,165.74 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1702",
+            "TCP: 443",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn578034962.opengw.net&ip=133.218.25.217&tcp=1702&udp=1630&sid=1798211258080&hid=21174023",
+            "do_openvpn.aspx?fqdn=public-vpn-67.opengw.net&ip=219.100.37.84&tcp=443&udp=1195&sid=1798231204117&hid=15094255",
             "OpenVPN",
-            "TCP: 1702",
-            "UDP: 1630"
+            "TCP: 443",
+            "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn578034962.opengw.net:1702"
+            "public-vpn-67.opengw.net"
         ],
         ""
     ],
     [
         [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
+            "..\/images\/flags\/JP.png",
+            "Japan"
         ],
         [
-            "vpn633946009.opengw.net",
-            "59.8.32.44"
+            "vpn720772320.opengw.net",
+            "153.210.67.139"
         ],
         [
-            "43 sessions",
-            "6 days",
-            "Total 1,597,327 users"
+            "66 sessions",
+            "5 days",
+            "Total 647,224 users"
         ],
         [
-            "274.32 Mbps",
-            "Ping: 33 ms",
-            "110,507.15 GB",
+            "415.60 Mbps",
+            "Ping: 9 ms",
+            "96,718.91 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1353",
+            "TCP: 1269",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn633946009.opengw.net&ip=59.8.32.44&tcp=1353&udp=1388&sid=1798211258080&hid=19092442",
+            "do_openvpn.aspx?fqdn=vpn720772320.opengw.net&ip=153.210.67.139&tcp=1269&udp=1815&sid=1798231204117&hid=24260363",
             "OpenVPN",
-            "TCP: 1353",
-            "UDP: 1388"
+            "TCP: 1269",
+            "UDP: 1815"
         ],
         [
             "MS-SSTP",
-            "vpn633946009.opengw.net:1353"
+            "vpn720772320.opengw.net:1269"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn553734099.opengw.net",
+            "111.107.47.57"
+        ],
+        [
+            "75 sessions",
+            "5 days",
+            "Total 171,756 users"
+        ],
+        [
+            "481.91 Mbps",
+            "Ping: 26 ms",
+            "17,321.19 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1855",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn553734099.opengw.net&ip=111.107.47.57&tcp=1855&udp=1849&sid=1798231204117&hid=25187327",
+            "OpenVPN",
+            "TCP: 1855",
+            "UDP: 1849"
+        ],
+        [
+            "MS-SSTP",
+            "vpn553734099.opengw.net:1855"
         ],
         ""
     ],
@@ -1106,14 +1064,14 @@
             "103.152.178.63"
         ],
         [
-            "104 sessions",
+            "105 sessions",
             "5 days",
-            "Total 5,599,962 users"
+            "Total 5,600,874 users"
         ],
         [
-            "41.97 Mbps",
+            "34.32 Mbps",
             "Ping: 20 ms",
-            "545,217.84 GB",
+            "545,352.84 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -1123,7 +1081,7 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=2i6.opengw.net&ip=103.152.178.63&tcp=443&udp=443&sid=1798211258080&hid=21565308",
+            "do_openvpn.aspx?fqdn=2i6.opengw.net&ip=103.152.178.63&tcp=443&udp=443&sid=1798231204117&hid=21565308",
             "OpenVPN",
             "TCP: 443",
             "UDP: 443"
@@ -1136,276 +1094,40 @@
     ],
     [
         [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn442224712.opengw.net",
-            "124.49.65.37"
-        ],
-        [
-            "28 sessions",
-            "5 days",
-            "Total 34,215 users"
-        ],
-        [
-            "400.85 Mbps",
-            "Ping: 60 ms",
-            "1,433.40 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn442224712.opengw.net&ip=124.49.65.37&tcp=995&udp=1195&sid=1798211258080&hid=27662055",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn442224712.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
             "..\/images\/flags\/JP.png",
             "Japan"
         ],
         [
-            "public-vpn-257.opengw.net",
-            "219.100.37.208",
-            "(public-vpn-13-16.vpngate.v4.open.ad.jp)"
+            "public-vpn-57.opengw.net",
+            "219.100.37.21",
+            "(public-vpn-02-05.vpngate.v4.open.ad.jp)"
         ],
         [
-            "128 sessions",
+            "139 sessions",
             "62 days",
-            "Total 19,022,836 users"
+            "Total 8,709,295 users"
         ],
         [
-            "321.54 Mbps",
-            "Ping: 22 ms",
-            "1,021,856.52 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 443",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=public-vpn-257.opengw.net&ip=219.100.37.208&tcp=443&udp=1195&sid=1798211258080&hid=15135005",
-            "OpenVPN",
-            "TCP: 443",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "public-vpn-257.opengw.net"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn194702529.opengw.net",
-            "121.155.163.219"
-        ],
-        [
-            "18 sessions",
-            "5 days",
-            "Total 107,933 users"
-        ],
-        [
-            "81.68 Mbps",
-            "Ping: 31 ms",
-            "6,998.61 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1457",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn194702529.opengw.net&ip=121.155.163.219&tcp=1457&udp=1814&sid=1798211258080&hid=20935112",
-            "OpenVPN",
-            "TCP: 1457",
-            "UDP: 1814"
-        ],
-        [
-            "MS-SSTP",
-            "vpn194702529.opengw.net:1457"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn909668993.opengw.net",
-            "125.129.19.187"
-        ],
-        [
-            "3 sessions",
-            "5 days",
-            "Total 36,604 users"
-        ],
-        [
-            "637.10 Mbps",
-            "Ping: 32 ms",
-            "5,137.63 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1792",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn909668993.opengw.net&ip=125.129.19.187&tcp=1792&udp=1562&sid=1798211258080&hid=27876984",
-            "OpenVPN",
-            "TCP: 1792",
-            "UDP: 1562"
-        ],
-        [
-            "MS-SSTP",
-            "vpn909668993.opengw.net:1792"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn774482453.opengw.net",
-            "183.99.25.231"
-        ],
-        [
-            "32 sessions",
-            "5 days",
-            "Total 791,239 users"
-        ],
-        [
-            "23.95 Mbps",
-            "Ping: 30 ms",
-            "132,547.36 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn774482453.opengw.net&ip=183.99.25.231&tcp=995&udp=1195&sid=1798211258080&hid=18299021",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn774482453.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn160391704.opengw.net",
-            "126.77.139.139"
-        ],
-        [
-            "8 sessions",
-            "4 days",
-            "Total 289,629 users"
-        ],
-        [
-            "369.25 Mbps",
-            "Ping: 37 ms",
-            "26,192.43 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1852",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn160391704.opengw.net&ip=126.77.139.139&tcp=1852&udp=1578&sid=1798211258080&hid=22082111",
-            "OpenVPN",
-            "TCP: 1852",
-            "UDP: 1578"
-        ],
-        [
-            "MS-SSTP",
-            "vpn160391704.opengw.net:1852"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/RU.png",
-            "Russian Federation"
-        ],
-        [
-            "vpn774748764.opengw.net",
-            "109.68.187.94",
-            "(static-109-68-187-94.tel.ru)"
-        ],
-        [
-            "0 sessions",
-            "17 days",
-            "Total 1,447 users"
-        ],
-        [
-            "0.00 Mbps",
+            "345.48 Mbps",
             "Ping: 21 ms",
-            "33.63 GB",
+            "663,329.79 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1661",
+            "TCP: 443",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn774748764.opengw.net&ip=109.68.187.94&tcp=1661&udp=1740&sid=1798211258080&hid=27908574",
+            "do_openvpn.aspx?fqdn=public-vpn-57.opengw.net&ip=219.100.37.21&tcp=443&udp=0&sid=1798231204117&hid=15094244",
             "OpenVPN",
-            "TCP: 1661",
-            "UDP: 1740"
+            "TCP: 443"
         ],
         [
             "MS-SSTP",
-            "vpn774748764.opengw.net:1661"
+            "public-vpn-57.opengw.net"
         ],
         ""
     ],
@@ -1415,270 +1137,36 @@
             "Japan"
         ],
         [
-            "vpn262026207.opengw.net",
-            "126.24.191.55"
-        ],
-        [
-            "61 sessions",
-            "2 days",
-            "Total 52,493 users"
-        ],
-        [
-            "61.90 Mbps",
-            "Ping: 3 ms",
-            "4,804.01 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1673",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn262026207.opengw.net&ip=126.24.191.55&tcp=1673&udp=1534&sid=1798211258080&hid=23872777",
-            "OpenVPN",
-            "TCP: 1673",
-            "UDP: 1534"
-        ],
-        [
-            "MS-SSTP",
-            "vpn262026207.opengw.net:1673"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn449287030.opengw.net",
-            "223.219.1.70"
-        ],
-        [
-            "64 sessions",
-            "2 days",
-            "Total 433,547 users"
-        ],
-        [
-            "87.15 Mbps",
-            "Ping: 5 ms",
-            "24,510.16 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn449287030.opengw.net&ip=223.219.1.70&tcp=995&udp=1195&sid=1798211258080&hid=23351872",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn449287030.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn228273615.opengw.net",
-            "175.131.69.138"
-        ],
-        [
-            "20 sessions",
-            "2 days",
-            "Total 164,472 users"
-        ],
-        [
-            "593.12 Mbps",
-            "Ping: 5 ms",
-            "17,416.72 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1454",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn228273615.opengw.net&ip=175.131.69.138&tcp=1454&udp=1996&sid=1798211258080&hid=23238448",
-            "OpenVPN",
-            "TCP: 1454",
-            "UDP: 1996"
-        ],
-        [
-            "MS-SSTP",
-            "vpn228273615.opengw.net:1454"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn976389252.opengw.net",
-            "220.93.26.44"
-        ],
-        [
-            "25 sessions",
-            "2 days",
-            "Total 27,983 users"
-        ],
-        [
-            "70.98 Mbps",
-            "Ping: 29 ms",
-            "2,115.20 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1341",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn976389252.opengw.net&ip=220.93.26.44&tcp=1341&udp=1623&sid=1798211258080&hid=27010588",
-            "OpenVPN",
-            "TCP: 1341",
-            "UDP: 1623"
-        ],
-        [
-            "MS-SSTP",
-            "vpn976389252.opengw.net:1341"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn607845372.opengw.net",
-            "222.113.226.238"
-        ],
-        [
-            "6 sessions",
-            "2 days",
-            "Total 320,112 users"
-        ],
-        [
-            "678.50 Mbps",
-            "Ping: 34 ms",
-            "45,451.44 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn607845372.opengw.net&ip=222.113.226.238&tcp=995&udp=1195&sid=1798211258080&hid=22604806",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn607845372.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn511677722.opengw.net",
-            "220.127.136.187"
+            "vpn125817256.opengw.net",
+            "106.167.105.154"
         ],
         [
             "17 sessions",
-            "2 days",
-            "Total 10,336 users"
+            "4 days",
+            "Total 144,739 users"
         ],
         [
-            "90.77 Mbps",
-            "Ping: 32 ms",
-            "720.74 GB",
+            "90.02 Mbps",
+            "Ping: 5 ms",
+            "10,997.47 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1985",
+            "TCP: 1999",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn511677722.opengw.net&ip=220.127.136.187&tcp=1985&udp=1575&sid=1798211258080&hid=27620459",
+            "do_openvpn.aspx?fqdn=vpn125817256.opengw.net&ip=106.167.105.154&tcp=1999&udp=1480&sid=1798231204117&hid=20238565",
             "OpenVPN",
-            "TCP: 1985",
-            "UDP: 1575"
+            "TCP: 1999",
+            "UDP: 1480"
         ],
         [
             "MS-SSTP",
-            "vpn511677722.opengw.net:1985"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/VN.png",
-            "Viet Nam"
-        ],
-        [
-            "vpn706305964.opengw.net",
-            "1.54.163.40"
-        ],
-        [
-            "145 sessions",
-            "2 days",
-            "Total 31,078 users"
-        ],
-        [
-            "342.11 Mbps",
-            "Ping: 25 ms",
-            "5,566.54 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1271",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn706305964.opengw.net&ip=1.54.163.40&tcp=1271&udp=1731&sid=1798211258096&hid=27295970",
-            "OpenVPN",
-            "TCP: 1271",
-            "UDP: 1731"
-        ],
-        [
-            "MS-SSTP",
-            "vpn706305964.opengw.net:1271"
+            "vpn125817256.opengw.net:1999"
         ],
         ""
     ],
@@ -1688,18 +1176,18 @@
             "Korea Republic of"
         ],
         [
-            "vpn184908966.opengw.net",
-            "175.192.34.99"
+            "vpn915697219.opengw.net",
+            "59.8.153.49"
         ],
         [
-            "43 sessions",
-            "2 days",
-            "Total 53,966 users"
+            "52 sessions",
+            "5 days",
+            "Total 57,547 users"
         ],
         [
-            "81.82 Mbps",
-            "Ping: 34 ms",
-            "4,780.30 GB",
+            "414.01 Mbps",
+            "Ping: 31 ms",
+            "8,524.92 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -1710,131 +1198,53 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn184908966.opengw.net&ip=175.192.34.99&tcp=995&udp=1195&sid=1798211258096&hid=23241290",
+            "do_openvpn.aspx?fqdn=vpn915697219.opengw.net&ip=59.8.153.49&tcp=995&udp=1195&sid=1798231204117&hid=25721318",
             "OpenVPN",
             "TCP: 995",
             "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn184908966.opengw.net:995"
+            "vpn915697219.opengw.net:995"
         ],
         ""
     ],
     [
         [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
+            "..\/images\/flags\/JP.png",
+            "Japan"
         ],
         [
-            "vpn702836191.opengw.net",
-            "220.74.100.9"
+            "vpn747396066.opengw.net",
+            "106.177.161.112"
         ],
         [
-            "27 sessions",
-            "2 days",
-            "Total 20,776 users"
+            "2 sessions",
+            "5 days",
+            "Total 243,999 users"
         ],
         [
-            "37.59 Mbps",
-            "Ping: 29 ms",
-            "1,027.25 GB",
+            "288.37 Mbps",
+            "Ping: 4 ms",
+            "30,721.81 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1927",
+            "TCP: 1270",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn702836191.opengw.net&ip=220.74.100.9&tcp=1927&udp=1683&sid=1798211258096&hid=24691896",
+            "do_openvpn.aspx?fqdn=vpn747396066.opengw.net&ip=106.177.161.112&tcp=1270&udp=1825&sid=1798231204117&hid=22703839",
             "OpenVPN",
-            "TCP: 1927",
-            "UDP: 1683"
+            "TCP: 1270",
+            "UDP: 1825"
         ],
         [
             "MS-SSTP",
-            "vpn702836191.opengw.net:1927"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn694210248.opengw.net",
-            "218.51.164.217"
-        ],
-        [
-            "34 sessions",
-            "2 days",
-            "Total 154,199 users"
-        ],
-        [
-            "30.59 Mbps",
-            "Ping: 43 ms",
-            "9,495.87 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn694210248.opengw.net&ip=218.51.164.217&tcp=995&udp=1195&sid=1798211258096&hid=18470411",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn694210248.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn204414021.opengw.net",
-            "121.138.132.127"
-        ],
-        [
-            "25 sessions",
-            "2 days",
-            "Total 8,374 users"
-        ],
-        [
-            "383.71 Mbps",
-            "Ping: 32 ms",
-            "782.73 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1698",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn204414021.opengw.net&ip=121.138.132.127&tcp=1698&udp=1736&sid=1798211258096&hid=18786933",
-            "OpenVPN",
-            "TCP: 1698",
-            "UDP: 1736"
-        ],
-        [
-            "MS-SSTP",
-            "vpn204414021.opengw.net:1698"
+            "vpn747396066.opengw.net:1270"
         ],
         ""
     ],
@@ -1844,136 +1254,292 @@
             "Russian Federation"
         ],
         [
-            "vpn848880802.opengw.net",
-            "46.227.24.74",
-            "(74.24.227.46.sub.tsl.ru)"
+            "vpn753108762.opengw.net",
+            "86.102.91.81"
+        ],
+        [
+            "1 sessions",
+            "5 days",
+            "Total 47,406 users"
+        ],
+        [
+            "57.70 Mbps",
+            "Ping: 137 ms",
+            "2,001.78 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1847",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn753108762.opengw.net&ip=86.102.91.81&tcp=1847&udp=1449&sid=1798231204117&hid=24622337",
+            "OpenVPN",
+            "TCP: 1847",
+            "UDP: 1449"
+        ],
+        [
+            "MS-SSTP",
+            "vpn753108762.opengw.net:1847"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn942380032.opengw.net",
+            "126.36.228.72"
+        ],
+        [
+            "50 sessions",
+            "3 days",
+            "Total 98,779 users"
+        ],
+        [
+            "372.12 Mbps",
+            "Ping: 4 ms",
+            "13,245.01 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1347",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn942380032.opengw.net&ip=126.36.228.72&tcp=1347&udp=1982&sid=1798231204117&hid=26465782",
+            "OpenVPN",
+            "TCP: 1347",
+            "UDP: 1982"
+        ],
+        [
+            "MS-SSTP",
+            "vpn942380032.opengw.net:1347"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn430037582.opengw.net",
+            "175.129.226.5",
+            "(KD175129226005.ppp-bb.dion.ne.jp)"
+        ],
+        [
+            "8 sessions",
+            "3 days",
+            "Total 49,942 users"
+        ],
+        [
+            "89.68 Mbps",
+            "Ping: 9 ms",
+            "3,538.96 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1745",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn430037582.opengw.net&ip=175.129.226.5&tcp=1745&udp=1621&sid=1798231204117&hid=20753249",
+            "OpenVPN",
+            "TCP: 1745",
+            "UDP: 1621"
+        ],
+        [
+            "MS-SSTP",
+            "vpn430037582.opengw.net:1745"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn394246060.opengw.net",
+            "221.147.9.78"
+        ],
+        [
+            "59 sessions",
+            "3 days",
+            "Total 72,612 users"
+        ],
+        [
+            "590.14 Mbps",
+            "Ping: 27 ms",
+            "9,034.02 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 995",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn394246060.opengw.net&ip=221.147.9.78&tcp=995&udp=1195&sid=1798231204117&hid=26927852",
+            "OpenVPN",
+            "TCP: 995",
+            "UDP: 1195"
+        ],
+        [
+            "MS-SSTP",
+            "vpn394246060.opengw.net:995"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn402044879.opengw.net",
+            "211.185.142.92"
+        ],
+        [
+            "72 sessions",
+            "3 days",
+            "Total 2,086,794 users"
+        ],
+        [
+            "439.60 Mbps",
+            "Ping: 28 ms",
+            "274,167.64 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 995",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn402044879.opengw.net&ip=211.185.142.92&tcp=995&udp=1195&sid=1798231204133&hid=15386214",
+            "OpenVPN",
+            "TCP: 995",
+            "UDP: 1195"
+        ],
+        [
+            "MS-SSTP",
+            "vpn402044879.opengw.net:995"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/RU.png",
+            "Russian Federation"
+        ],
+        [
+            "vpn539178267.opengw.net",
+            "185.107.240.42"
+        ],
+        [
+            "13 sessions",
+            "3 days",
+            "Total 1,948 users"
+        ],
+        [
+            "207.45 Mbps",
+            "Ping: 24 ms",
+            "208.54 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1802",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn539178267.opengw.net&ip=185.107.240.42&tcp=1802&udp=1902&sid=1798231204133&hid=26481832",
+            "OpenVPN",
+            "TCP: 1802",
+            "UDP: 1902"
+        ],
+        [
+            "MS-SSTP",
+            "vpn539178267.opengw.net:1802"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn245217894.opengw.net",
+            "1.247.139.230"
+        ],
+        [
+            "28 sessions",
+            "3 days",
+            "Total 181,200 users"
+        ],
+        [
+            "290.49 Mbps",
+            "Ping: 31 ms",
+            "21,430.51 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1599",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn245217894.opengw.net&ip=1.247.139.230&tcp=1599&udp=1378&sid=1798231204133&hid=22204783",
+            "OpenVPN",
+            "TCP: 1599",
+            "UDP: 1378"
+        ],
+        [
+            "MS-SSTP",
+            "vpn245217894.opengw.net:1599"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn667999250.opengw.net",
+            "221.166.249.147"
         ],
         [
             "0 sessions",
-            "2 days",
-            "Total 757 users"
+            "3 days",
+            "Total 72,161 users"
         ],
         [
-            "44.90 Mbps",
-            "Ping: 112 ms",
-            "29.48 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1237",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn848880802.opengw.net&ip=46.227.24.74&tcp=1237&udp=1195&sid=1798211258096&hid=27970060",
-            "OpenVPN",
-            "TCP: 1237",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn848880802.opengw.net:1237"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn544980346.opengw.net",
-            "111.234.171.25"
-        ],
-        [
-            "60 sessions",
-            "18 hours",
-            "Total 64,109 users"
-        ],
-        [
-            "490.11 Mbps",
-            "Ping: 3 ms",
-            "6,419.09 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1910",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn544980346.opengw.net&ip=111.234.171.25&tcp=1910&udp=1352&sid=1798211258096&hid=27617257",
-            "OpenVPN",
-            "TCP: 1910",
-            "UDP: 1352"
-        ],
-        [
-            "MS-SSTP",
-            "vpn544980346.opengw.net:1910"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn475858293.opengw.net",
-            "153.135.6.164"
-        ],
-        [
-            "35 sessions",
-            "18 hours",
-            "Total 1,498,629 users"
-        ],
-        [
-            "238.02 Mbps",
-            "Ping: 16 ms",
-            "50,427.49 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1512",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn475858293.opengw.net&ip=153.135.6.164&tcp=1512&udp=1763&sid=1798211258096&hid=20746375",
-            "OpenVPN",
-            "TCP: 1512",
-            "UDP: 1763"
-        ],
-        [
-            "MS-SSTP",
-            "vpn475858293.opengw.net:1512"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn173090820.opengw.net",
-            "220.92.157.114"
-        ],
-        [
-            "19 sessions",
-            "18 hours",
-            "Total 322 users"
-        ],
-        [
-            "255.55 Mbps",
+            "303.43 Mbps",
             "Ping: 25 ms",
-            "27.07 GB",
+            "8,777.59 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -1984,14 +1550,14 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn173090820.opengw.net&ip=220.92.157.114&tcp=995&udp=1195&sid=1798211258096&hid=25547297",
+            "do_openvpn.aspx?fqdn=vpn667999250.opengw.net&ip=221.166.249.147&tcp=995&udp=1195&sid=1798231204133&hid=22078264",
             "OpenVPN",
             "TCP: 995",
             "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn173090820.opengw.net:995"
+            "vpn667999250.opengw.net:995"
         ],
         ""
     ],
@@ -2001,36 +1567,190 @@
             "Korea Republic of"
         ],
         [
-            "vpn885473720.opengw.net",
-            "117.123.68.21"
+            "vpn196454265.opengw.net",
+            "220.126.207.80"
         ],
         [
-            "40 sessions",
-            "18 hours",
-            "Total 53,179 users"
+            "0 sessions",
+            "3 days",
+            "Total 125,705 users"
         ],
         [
-            "82.01 Mbps",
+            "608.51 Mbps",
             "Ping: 32 ms",
-            "1,466.33 GB",
+            "14,139.70 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 995",
+            "TCP: 1666",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn885473720.opengw.net&ip=117.123.68.21&tcp=995&udp=1195&sid=1798211258096&hid=27583967",
+            "do_openvpn.aspx?fqdn=vpn196454265.opengw.net&ip=220.126.207.80&tcp=1666&udp=1640&sid=1798231204133&hid=21267231",
             "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
+            "TCP: 1666",
+            "UDP: 1640"
         ],
         [
             "MS-SSTP",
-            "vpn885473720.opengw.net:995"
+            "vpn196454265.opengw.net:1666"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn300587205.opengw.net",
+            "60.93.114.201"
+        ],
+        [
+            "27 sessions",
+            "22 hours",
+            "Total 49,597 users"
+        ],
+        [
+            "97.25 Mbps",
+            "Ping: 12 ms",
+            "3,034.63 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1234",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn300587205.opengw.net&ip=60.93.114.201&tcp=1234&udp=0&sid=1798231204133&hid=25253182",
+            "OpenVPN",
+            "TCP: 1234"
+        ],
+        [
+            "MS-SSTP",
+            "vpn300587205.opengw.net:1234"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn110472687.opengw.net",
+            "36.12.228.153"
+        ],
+        [
+            "92 sessions",
+            "22 hours",
+            "Total 654,837 users"
+        ],
+        [
+            "846.83 Mbps",
+            "Ping: 2 ms",
+            "171,683.95 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1418",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn110472687.opengw.net&ip=36.12.228.153&tcp=1418&udp=1318&sid=1798231204133&hid=23782664",
+            "OpenVPN",
+            "TCP: 1418",
+            "UDP: 1318"
+        ],
+        [
+            "MS-SSTP",
+            "vpn110472687.opengw.net:1418"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn558394413.opengw.net",
+            "126.145.66.67"
+        ],
+        [
+            "11 sessions",
+            "22 hours",
+            "Total 41,316 users"
+        ],
+        [
+            "142.89 Mbps",
+            "Ping: 12 ms",
+            "3,611.91 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1912",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn558394413.opengw.net&ip=126.145.66.67&tcp=1912&udp=0&sid=1798231204133&hid=21836904",
+            "OpenVPN",
+            "TCP: 1912"
+        ],
+        [
+            "MS-SSTP",
+            "vpn558394413.opengw.net:1912"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn986352423.opengw.net",
+            "36.12.187.151"
+        ],
+        [
+            "5 sessions",
+            "22 hours",
+            "Total 11,022 users"
+        ],
+        [
+            "342.89 Mbps",
+            "Ping: 19 ms",
+            "1,431.66 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1789",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn986352423.opengw.net&ip=36.12.187.151&tcp=1789&udp=1406&sid=1798231204133&hid=23109613",
+            "OpenVPN",
+            "TCP: 1789",
+            "UDP: 1406"
+        ],
+        [
+            "MS-SSTP",
+            "vpn986352423.opengw.net:1789"
         ],
         ""
     ],
@@ -2040,114 +1760,75 @@
             "Korea Republic of"
         ],
         [
-            "vpn439257550.opengw.net",
-            "210.105.176.238"
+            "vpn174820820.opengw.net",
+            "121.189.125.34"
         ],
         [
-            "19 sessions",
-            "18 hours",
-            "Total 140 users"
+            "27 sessions",
+            "22 hours",
+            "Total 19,982 users"
         ],
         [
-            "159.91 Mbps",
-            "Ping: 24 ms",
-            "17.25 GB",
+            "438.84 Mbps",
+            "Ping: 28 ms",
+            "1,999.17 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1709",
+            "TCP: 995",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn439257550.opengw.net&ip=210.105.176.238&tcp=1709&udp=1739&sid=1798211258096&hid=21524645",
+            "do_openvpn.aspx?fqdn=vpn174820820.opengw.net&ip=121.189.125.34&tcp=995&udp=1195&sid=1798231204133&hid=27770878",
             "OpenVPN",
-            "TCP: 1709",
-            "UDP: 1739"
+            "TCP: 995",
+            "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn439257550.opengw.net:1709"
+            "vpn174820820.opengw.net:995"
         ],
         ""
     ],
     [
         [
-            "..\/images\/flags\/TH.png",
-            "Thailand"
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
         ],
         [
-            "vpn597024046.opengw.net",
-            "58.136.24.147"
+            "vpn370723894.opengw.net",
+            "220.76.63.6"
         ],
         [
-            "130 sessions",
-            "0 mins",
-            "Total 43,438 users"
+            "33 sessions",
+            "22 hours",
+            "Total 40,900 users"
         ],
         [
-            "386.23 Mbps",
-            "Ping: 2 ms",
-            "6,978.30 GB",
+            "367.40 Mbps",
+            "Ping: 32 ms",
+            "1,462.32 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1930",
+            "TCP: 1308",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn597024046.opengw.net&ip=58.136.24.147&tcp=1930&udp=1969&sid=1798211258096&hid=16686008",
+            "do_openvpn.aspx?fqdn=vpn370723894.opengw.net&ip=220.76.63.6&tcp=1308&udp=1473&sid=1798231204133&hid=26916592",
             "OpenVPN",
-            "TCP: 1930",
-            "UDP: 1969"
+            "TCP: 1308",
+            "UDP: 1473"
         ],
         [
             "MS-SSTP",
-            "vpn597024046.opengw.net:1930"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn257845930.opengw.net",
-            "115.36.211.48"
-        ],
-        [
-            "76 sessions",
-            "0 mins",
-            "Total 42,438 users"
-        ],
-        [
-            "941.69 Mbps",
-            "Ping: 6 ms",
-            "3,548.54 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1256",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn257845930.opengw.net&ip=115.36.211.48&tcp=1256&udp=1596&sid=1798211258096&hid=27320633",
-            "OpenVPN",
-            "TCP: 1256",
-            "UDP: 1596"
-        ],
-        [
-            "MS-SSTP",
-            "vpn257845930.opengw.net:1256"
+            "vpn370723894.opengw.net:1308"
         ],
         ""
     ],
@@ -2157,36 +1838,114 @@
             "Japan"
         ],
         [
-            "vpn104320118.opengw.net",
-            "219.54.189.18"
+            "vpn349489107.opengw.net",
+            "126.103.147.43"
         ],
         [
-            "56 sessions",
+            "50 sessions",
             "0 mins",
-            "Total 279,934 users"
+            "Total 221,047 users"
         ],
         [
-            "552.10 Mbps",
+            "596.08 Mbps",
             "Ping: 4 ms",
-            "73,121.21 GB",
+            "38,183.56 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1453",
+            "TCP: 1826",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn104320118.opengw.net&ip=219.54.189.18&tcp=1453&udp=1502&sid=1798211258096&hid=23389874",
+            "do_openvpn.aspx?fqdn=vpn349489107.opengw.net&ip=126.103.147.43&tcp=1826&udp=1829&sid=1798231204133&hid=24060022",
             "OpenVPN",
-            "TCP: 1453",
-            "UDP: 1502"
+            "TCP: 1826",
+            "UDP: 1829"
         ],
         [
             "MS-SSTP",
-            "vpn104320118.opengw.net:1453"
+            "vpn349489107.opengw.net:1826"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn940221145.opengw.net",
+            "125.128.131.156"
+        ],
+        [
+            "15 sessions",
+            "22 hours",
+            "Total 557 users"
+        ],
+        [
+            "73.13 Mbps",
+            "Ping: 34 ms",
+            "7.48 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1494",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn940221145.opengw.net&ip=125.128.131.156&tcp=1494&udp=1418&sid=1798231204133&hid=27868655",
+            "OpenVPN",
+            "TCP: 1494",
+            "UDP: 1418"
+        ],
+        [
+            "MS-SSTP",
+            "vpn940221145.opengw.net:1494"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn254219744.opengw.net",
+            "125.131.29.196"
+        ],
+        [
+            "4 sessions",
+            "22 hours",
+            "Total 33,418 users"
+        ],
+        [
+            "735.94 Mbps",
+            "Ping: 32 ms",
+            "3,974.02 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1530",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn254219744.opengw.net&ip=125.131.29.196&tcp=1530&udp=1629&sid=1798231204133&hid=21174670",
+            "OpenVPN",
+            "TCP: 1530",
+            "UDP: 1629"
+        ],
+        [
+            "MS-SSTP",
+            "vpn254219744.opengw.net:1530"
         ],
         ""
     ],
@@ -2200,14 +1959,14 @@
             "217.138.212.62"
         ],
         [
-            "98 sessions",
+            "116 sessions",
             "0 mins",
-            "Total 7,454,162 users"
+            "Total 7,455,857 users"
         ],
         [
-            "533.52 Mbps",
+            "625.23 Mbps",
             "Ping: 3 ms",
-            "1,335,085.71 GB",
+            "1,335,525.37 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -2217,7 +1976,7 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=opengw.opengw.net&ip=217.138.212.62&tcp=443&udp=1194&sid=1798211258096&hid=8906669",
+            "do_openvpn.aspx?fqdn=opengw.opengw.net&ip=217.138.212.62&tcp=443&udp=1194&sid=1798231204133&hid=8906669",
             "OpenVPN",
             "TCP: 443",
             "UDP: 1194"
@@ -2230,79 +1989,40 @@
     ],
     [
         [
-            "..\/images\/flags\/JP.png",
-            "Japan"
+            "..\/images\/flags\/RU.png",
+            "Russian Federation"
         ],
         [
-            "vpn764346337.opengw.net",
-            "125.51.178.142"
+            "vpn127479778.opengw.net",
+            "37.140.57.53"
         ],
         [
-            "48 sessions",
-            "0 mins",
-            "Total 92,080 users"
+            "6 sessions",
+            "22 hours",
+            "Total 5,834 users"
         ],
         [
-            "365.06 Mbps",
-            "Ping: 19 ms",
-            "9,234.79 GB",
+            "82.69 Mbps",
+            "Ping: 51 ms",
+            "505.07 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1522",
+            "TCP: 1336",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn764346337.opengw.net&ip=125.51.178.142&tcp=1522&udp=1567&sid=1798211258096&hid=24533711",
+            "do_openvpn.aspx?fqdn=vpn127479778.opengw.net&ip=37.140.57.53&tcp=1336&udp=1455&sid=1798231204133&hid=23771449",
             "OpenVPN",
-            "TCP: 1522",
-            "UDP: 1567"
+            "TCP: 1336",
+            "UDP: 1455"
         ],
         [
             "MS-SSTP",
-            "vpn764346337.opengw.net:1522"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn868590590.opengw.net",
-            "61.76.133.239"
-        ],
-        [
-            "3 sessions",
-            "18 hours",
-            "Total 4,193 users"
-        ],
-        [
-            "78.67 Mbps",
-            "Ping: 27 ms",
-            "94.56 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1361",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn868590590.opengw.net&ip=61.76.133.239&tcp=1361&udp=1277&sid=1798211258096&hid=27543899",
-            "OpenVPN",
-            "TCP: 1361",
-            "UDP: 1277"
-        ],
-        [
-            "MS-SSTP",
-            "vpn868590590.opengw.net:1361"
+            "vpn127479778.opengw.net:1336"
         ],
         ""
     ],
@@ -2312,232 +2032,37 @@
             "Japan"
         ],
         [
-            "vpn994410276.opengw.net",
-            "115.39.101.57"
+            "vpn956691404.opengw.net",
+            "43.232.167.30",
+            "(43x232x167x30.ap43.ftth.ucom.ne.jp)"
         ],
         [
-            "9 sessions",
+            "46 sessions",
             "0 mins",
-            "Total 22,742 users"
+            "Total 22,336 users"
         ],
         [
-            "640.47 Mbps",
-            "Ping: 7 ms",
-            "2,650.65 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1852",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn994410276.opengw.net&ip=115.39.101.57&tcp=1852&udp=1506&sid=1798211258096&hid=23140207",
-            "OpenVPN",
-            "TCP: 1852",
-            "UDP: 1506"
-        ],
-        [
-            "MS-SSTP",
-            "vpn994410276.opengw.net:1852"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn251556737.opengw.net",
-            "1.212.119.205"
-        ],
-        [
-            "18 sessions",
-            "18 hours",
-            "Total 9,512 users"
-        ],
-        [
-            "263.86 Mbps",
-            "Ping: 39 ms",
-            "205.70 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn251556737.opengw.net&ip=1.212.119.205&tcp=995&udp=1195&sid=1798211258096&hid=27964919",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn251556737.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn884953439.opengw.net",
-            "126.77.197.226",
-            "(softbank126077197226.bbtec.net)"
-        ],
-        [
-            "24 sessions",
-            "0 mins",
-            "Total 38,813 users"
-        ],
-        [
-            "602.12 Mbps",
-            "Ping: 14 ms",
-            "3,324.93 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1386",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn884953439.opengw.net&ip=126.77.197.226&tcp=1386&udp=1805&sid=1798211258096&hid=26488952",
-            "OpenVPN",
-            "TCP: 1386",
-            "UDP: 1805"
-        ],
-        [
-            "MS-SSTP",
-            "vpn884953439.opengw.net:1386"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/AU.png",
-            "Australia"
-        ],
-        [
-            "vpn908419995.opengw.net",
-            "203.220.62.136"
-        ],
-        [
-            "22 sessions",
-            "0 mins",
-            "Total 5,107 users"
-        ],
-        [
-            "34.40 Mbps",
+            "244.11 Mbps",
             "Ping: 5 ms",
-            "224.85 GB",
+            "2,325.37 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1222",
+            "TCP: 1672",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn908419995.opengw.net&ip=203.220.62.136&tcp=1222&udp=1501&sid=1798211258096&hid=23015792",
+            "do_openvpn.aspx?fqdn=vpn956691404.opengw.net&ip=43.232.167.30&tcp=1672&udp=1914&sid=1798231204133&hid=21437724",
             "OpenVPN",
-            "TCP: 1222",
-            "UDP: 1501"
+            "TCP: 1672",
+            "UDP: 1914"
         ],
         [
             "MS-SSTP",
-            "vpn908419995.opengw.net:1222"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn970034535.opengw.net",
-            "115.36.169.145"
-        ],
-        [
-            "8 sessions",
-            "0 mins",
-            "Total 31,183 users"
-        ],
-        [
-            "28.73 Mbps",
-            "Ping: 13 ms",
-            "1,207.16 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1598",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn970034535.opengw.net&ip=115.36.169.145&tcp=1598&udp=1237&sid=1798211258096&hid=21805794",
-            "OpenVPN",
-            "TCP: 1598",
-            "UDP: 1237"
-        ],
-        [
-            "MS-SSTP",
-            "vpn970034535.opengw.net:1598"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn867928060.opengw.net",
-            "126.117.114.178"
-        ],
-        [
-            "25 sessions",
-            "0 mins",
-            "Total 1,048 users"
-        ],
-        [
-            "626.87 Mbps",
-            "Ping: 6 ms",
-            "57.68 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1686",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn867928060.opengw.net&ip=126.117.114.178&tcp=1686&udp=1566&sid=1798211258096&hid=28034180",
-            "OpenVPN",
-            "TCP: 1686",
-            "UDP: 1566"
-        ],
-        [
-            "MS-SSTP",
-            "vpn867928060.opengw.net:1686"
+            "vpn956691404.opengw.net:1672"
         ],
         ""
     ],
@@ -2547,153 +2072,36 @@
             "Korea Republic of"
         ],
         [
-            "vpn752399906.opengw.net",
-            "112.187.145.234"
+            "vpn732323694.opengw.net",
+            "125.180.174.68"
         ],
         [
-            "18 sessions",
-            "18 hours",
-            "Total 9,326 users"
+            "17 sessions",
+            "22 hours",
+            "Total 3,856 users"
         ],
         [
-            "112.87 Mbps",
-            "Ping: 32 ms",
-            "1,399.60 GB",
+            "387.60 Mbps",
+            "Ping: 65 ms",
+            "177.70 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 995",
+            "TCP: 1813",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn752399906.opengw.net&ip=112.187.145.234&tcp=995&udp=1195&sid=1798211258096&hid=24018119",
+            "do_openvpn.aspx?fqdn=vpn732323694.opengw.net&ip=125.180.174.68&tcp=1813&udp=1892&sid=1798231204133&hid=27496768",
             "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
+            "TCP: 1813",
+            "UDP: 1892"
         ],
         [
             "MS-SSTP",
-            "vpn752399906.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn454550137.opengw.net",
-            "113.192.102.144"
-        ],
-        [
-            "15 sessions",
-            "18 hours",
-            "Total 7,438 users"
-        ],
-        [
-            "38.12 Mbps",
-            "Ping: 38 ms",
-            "249.04 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn454550137.opengw.net&ip=113.192.102.144&tcp=995&udp=1195&sid=1798211258096&hid=27622615",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn454550137.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn450500142.opengw.net",
-            "14.53.239.1"
-        ],
-        [
-            "5 sessions",
-            "18 hours",
-            "Total 13,704 users"
-        ],
-        [
-            "237.06 Mbps",
-            "Ping: 35 ms",
-            "1,020.96 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1335",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn450500142.opengw.net&ip=14.53.239.1&tcp=1335&udp=1801&sid=1798211258096&hid=18205652",
-            "OpenVPN",
-            "TCP: 1335",
-            "UDP: 1801"
-        ],
-        [
-            "MS-SSTP",
-            "vpn450500142.opengw.net:1335"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn420936778.opengw.net",
-            "59.9.18.175"
-        ],
-        [
-            "29 sessions",
-            "18 hours",
-            "Total 85,238 users"
-        ],
-        [
-            "352.59 Mbps",
-            "Ping: 34 ms",
-            "11,177.80 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn420936778.opengw.net&ip=59.9.18.175&tcp=995&udp=1195&sid=1798211258096&hid=23283923",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn420936778.opengw.net:995"
+            "vpn732323694.opengw.net:1813"
         ],
         ""
     ],
@@ -2703,75 +2111,37 @@
             "Japan"
         ],
         [
-            "vpn346199217.opengw.net",
-            "221.44.205.161"
+            "vpn442234932.opengw.net",
+            "122.145.217.213",
+            "(213.217.145.122.ap.yournet.ne.jp)"
         ],
         [
-            "39 sessions",
+            "36 sessions",
             "0 mins",
-            "Total 98,972 users"
+            "Total 23,060 users"
         ],
         [
-            "951.93 Mbps",
-            "Ping: 6 ms",
-            "16,799.39 GB",
+            "89.52 Mbps",
+            "Ping: 11 ms",
+            "1,341.42 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 1692",
+            "TCP: 1633",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn346199217.opengw.net&ip=221.44.205.161&tcp=1692&udp=1331&sid=1798211258096&hid=21928898",
+            "do_openvpn.aspx?fqdn=vpn442234932.opengw.net&ip=122.145.217.213&tcp=1633&udp=1470&sid=1798231204133&hid=22862660",
             "OpenVPN",
-            "TCP: 1692",
-            "UDP: 1331"
+            "TCP: 1633",
+            "UDP: 1470"
         ],
         [
             "MS-SSTP",
-            "vpn346199217.opengw.net:1692"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/JP.png",
-            "Japan"
-        ],
-        [
-            "vpn822801593.opengw.net",
-            "126.63.153.253"
-        ],
-        [
-            "8 sessions",
-            "0 mins",
-            "Total 29,912 users"
-        ],
-        [
-            "96.00 Mbps",
-            "Ping: 4 ms",
-            "2,012.36 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1562",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn822801593.opengw.net&ip=126.63.153.253&tcp=1562&udp=1195&sid=1798211258096&hid=20202906",
-            "OpenVPN",
-            "TCP: 1562",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn822801593.opengw.net:1562"
+            "vpn442234932.opengw.net:1633"
         ],
         ""
     ],
@@ -2781,35 +2151,114 @@
             "Russian Federation"
         ],
         [
-            "vpn923647001.opengw.net",
-            "95.54.1.237"
+            "vpn154870682.opengw.net",
+            "109.237.234.183"
         ],
         [
-            "2 sessions",
-            "0 mins",
-            "Total 6,947 users"
+            "1 sessions",
+            "3 days",
+            "Total 1,154 users"
         ],
         [
-            "275.01 Mbps",
-            "Ping: 1 ms",
-            "684.61 GB",
+            "0.00 Mbps",
+            "Ping: 23 ms",
+            "22.85 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 995"
+            "TCP: 1751",
+            "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn923647001.opengw.net&ip=95.54.1.237&tcp=995&udp=1195&sid=1798211258096&hid=25555821",
+            "do_openvpn.aspx?fqdn=vpn154870682.opengw.net&ip=109.237.234.183&tcp=1751&udp=1315&sid=1798231204133&hid=24336999",
+            "OpenVPN",
+            "TCP: 1751",
+            "UDP: 1315"
+        ],
+        [
+            "MS-SSTP",
+            "vpn154870682.opengw.net:1751"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/RU.png",
+            "Russian Federation"
+        ],
+        [
+            "vpn563280130.opengw.net",
+            "213.129.46.76"
+        ],
+        [
+            "73 sessions",
+            "22 hours",
+            "Total 24,394 users"
+        ],
+        [
+            "67.54 Mbps",
+            "Ping: 114 ms",
+            "1,276.83 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1974",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn563280130.opengw.net&ip=213.129.46.76&tcp=1974&udp=1379&sid=1798231204133&hid=24476684",
+            "OpenVPN",
+            "TCP: 1974",
+            "UDP: 1379"
+        ],
+        [
+            "MS-SSTP",
+            "vpn563280130.opengw.net:1974"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn434672655.opengw.net",
+            "124.59.174.29"
+        ],
+        [
+            "20 sessions",
+            "22 hours",
+            "Total 21,539 users"
+        ],
+        [
+            "99.89 Mbps",
+            "Ping: 63 ms",
+            "1,691.42 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 995",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn434672655.opengw.net&ip=124.59.174.29&tcp=995&udp=1195&sid=1798231204133&hid=23239097",
             "OpenVPN",
             "TCP: 995",
             "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn923647001.opengw.net:995"
+            "vpn434672655.opengw.net:995"
         ],
         ""
     ],
@@ -2819,57 +2268,18 @@
             "Korea Republic of"
         ],
         [
-            "vpn276620314.opengw.net",
-            "211.54.99.122"
+            "vpn857876262.opengw.net",
+            "221.144.247.240"
         ],
         [
-            "9 sessions",
-            "18 hours",
-            "Total 15,145 users"
-        ],
-        [
-            "28.91 Mbps",
-            "Ping: 34 ms",
-            "1,023.38 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1992",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn276620314.opengw.net&ip=211.54.99.122&tcp=1992&udp=1364&sid=1798211258096&hid=17405613",
-            "OpenVPN",
-            "TCP: 1992",
-            "UDP: 1364"
-        ],
-        [
-            "MS-SSTP",
-            "vpn276620314.opengw.net:1992"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn603569747.opengw.net",
-            "220.80.54.199"
-        ],
-        [
-            "9 sessions",
+            "62 sessions",
             "0 mins",
-            "Total 2,326 users"
+            "Total 64,048 users"
         ],
         [
-            "487.50 Mbps",
-            "Ping: 29 ms",
-            "418.63 GB",
+            "515.42 Mbps",
+            "Ping: 35 ms",
+            "7,370.58 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -2880,14 +2290,14 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn603569747.opengw.net&ip=220.80.54.199&tcp=995&udp=1195&sid=1798211258096&hid=26097930",
+            "do_openvpn.aspx?fqdn=vpn857876262.opengw.net&ip=221.144.247.240&tcp=995&udp=1195&sid=1798231204133&hid=27043879",
             "OpenVPN",
             "TCP: 995",
             "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn603569747.opengw.net:995"
+            "vpn857876262.opengw.net:995"
         ],
         ""
     ],
@@ -2897,135 +2307,96 @@
             "Korea Republic of"
         ],
         [
-            "vpn616678963.opengw.net",
-            "124.55.39.60"
+            "vpn366773768.opengw.net",
+            "121.152.49.131"
         ],
         [
-            "49 sessions",
-            "18 hours",
-            "Total 33,804 users"
-        ],
-        [
-            "65.63 Mbps",
-            "Ping: 66 ms",
-            "4,802.49 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 995",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn616678963.opengw.net&ip=124.55.39.60&tcp=995&udp=1195&sid=1798211258096&hid=26941480",
-            "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn616678963.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn121844958.opengw.net",
-            "221.163.129.113"
-        ],
-        [
-            "47 sessions",
+            "3 sessions",
             "0 mins",
-            "Total 3,197 users"
+            "Total 717 users"
         ],
         [
-            "570.35 Mbps",
-            "Ping: 32 ms",
-            "162.35 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1536",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn121844958.opengw.net&ip=221.163.129.113&tcp=1536&udp=1453&sid=1798211258096&hid=28054459",
-            "OpenVPN",
-            "TCP: 1536",
-            "UDP: 1453"
-        ],
-        [
-            "MS-SSTP",
-            "vpn121844958.opengw.net:1536"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn517964018.opengw.net",
-            "1.240.128.118"
-        ],
-        [
-            "30 sessions",
-            "2 days",
-            "Total 769,345 users"
-        ],
-        [
-            "12.80 Mbps",
-            "Ping: 232 ms",
-            "10,301.70 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1323",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn517964018.opengw.net&ip=1.240.128.118&tcp=1323&udp=1195&sid=1798211258096&hid=22408047",
-            "OpenVPN",
-            "TCP: 1323",
-            "UDP: 1195"
-        ],
-        [
-            "MS-SSTP",
-            "vpn517964018.opengw.net:1323"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/KR.png",
-            "Korea Republic of"
-        ],
-        [
-            "vpn984373348.opengw.net",
-            "121.144.191.109"
-        ],
-        [
-            "23 sessions",
-            "0 mins",
-            "Total 11,440 users"
-        ],
-        [
-            "427.75 Mbps",
+            "76.01 Mbps",
             "Ping: 27 ms",
-            "769.86 GB",
+            "18.78 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1275",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn366773768.opengw.net&ip=121.152.49.131&tcp=1275&udp=1414&sid=1798231204133&hid=27475510",
+            "OpenVPN",
+            "TCP: 1275",
+            "UDP: 1414"
+        ],
+        [
+            "MS-SSTP",
+            "vpn366773768.opengw.net:1275"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn946111499.opengw.net",
+            "121.144.209.167"
+        ],
+        [
+            "20 sessions",
+            "0 mins",
+            "Total 7,665 users"
+        ],
+        [
+            "94.11 Mbps",
+            "Ping: 25 ms",
+            "274.29 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1301",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn946111499.opengw.net&ip=121.144.209.167&tcp=1301&udp=1337&sid=1798231204133&hid=27035545",
+            "OpenVPN",
+            "TCP: 1301",
+            "UDP: 1337"
+        ],
+        [
+            "MS-SSTP",
+            "vpn946111499.opengw.net:1301"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn784530188.opengw.net",
+            "220.83.250.136"
+        ],
+        [
+            "42 sessions",
+            "0 mins",
+            "Total 15,490 users"
+        ],
+        [
+            "803.34 Mbps",
+            "Ping: 29 ms",
+            "2,401.03 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -3036,14 +2407,14 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn984373348.opengw.net&ip=121.144.191.109&tcp=995&udp=1195&sid=1798211258096&hid=27193579",
+            "do_openvpn.aspx?fqdn=vpn784530188.opengw.net&ip=220.83.250.136&tcp=995&udp=1195&sid=1798231204133&hid=23102903",
             "OpenVPN",
             "TCP: 995",
             "UDP: 1195"
         ],
         [
             "MS-SSTP",
-            "vpn984373348.opengw.net:995"
+            "vpn784530188.opengw.net:995"
         ],
         ""
     ],
@@ -3053,36 +2424,114 @@
             "Korea Republic of"
         ],
         [
-            "vpn867467228.opengw.net",
-            "115.140.125.233"
+            "vpn395301823.opengw.net",
+            "221.168.174.132"
+        ],
+        [
+            "34 sessions",
+            "0 mins",
+            "Total 8,464 users"
+        ],
+        [
+            "568.01 Mbps",
+            "Ping: 31 ms",
+            "590.91 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1989",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn395301823.opengw.net&ip=221.168.174.132&tcp=1989&udp=1728&sid=1798231204133&hid=27639185",
+            "OpenVPN",
+            "TCP: 1989",
+            "UDP: 1728"
+        ],
+        [
+            "MS-SSTP",
+            "vpn395301823.opengw.net:1989"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn117209457.opengw.net",
+            "220.126.224.29"
+        ],
+        [
+            "0 sessions",
+            "0 mins",
+            "Total 100,882 users"
+        ],
+        [
+            "365.44 Mbps",
+            "Ping: 32 ms",
+            "7,194.02 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 995",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn117209457.opengw.net&ip=220.126.224.29&tcp=995&udp=1195&sid=1798231204133&hid=21223443",
+            "OpenVPN",
+            "TCP: 995",
+            "UDP: 1195"
+        ],
+        [
+            "MS-SSTP",
+            "vpn117209457.opengw.net:995"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/KR.png",
+            "Korea Republic of"
+        ],
+        [
+            "vpn633547202.opengw.net",
+            "1.223.33.149"
         ],
         [
             "5 sessions",
             "0 mins",
-            "Total 11,203 users"
+            "Total 5,280 users"
         ],
         [
-            "94.62 Mbps",
-            "Ping: 37 ms",
-            "1,477.99 GB",
+            "93.62 Mbps",
+            "Ping: 38 ms",
+            "190.60 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 995",
+            "TCP: 1379",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn867467228.opengw.net&ip=115.140.125.233&tcp=995&udp=1195&sid=1798211258096&hid=19878518",
+            "do_openvpn.aspx?fqdn=vpn633547202.opengw.net&ip=1.223.33.149&tcp=1379&udp=1619&sid=1798231204133&hid=26510323",
             "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
+            "TCP: 1379",
+            "UDP: 1619"
         ],
         [
             "MS-SSTP",
-            "vpn867467228.opengw.net:995"
+            "vpn633547202.opengw.net:1379"
         ],
         ""
     ],
@@ -3092,18 +2541,369 @@
             "Korea Republic of"
         ],
         [
-            "vpn801249850.opengw.net",
-            "59.8.242.31"
+            "vpn725171045.opengw.net",
+            "118.139.240.103"
         ],
         [
-            "4 sessions",
+            "13 sessions",
             "0 mins",
-            "Total 11,595 users"
+            "Total 5,820 users"
         ],
         [
-            "93.10 Mbps",
-            "Ping: 34 ms",
-            "605.18 GB",
+            "47.11 Mbps",
+            "Ping: 35 ms",
+            "293.74 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1338",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn725171045.opengw.net&ip=118.139.240.103&tcp=1338&udp=1717&sid=1798231204133&hid=26818781",
+            "OpenVPN",
+            "TCP: 1338",
+            "UDP: 1717"
+        ],
+        [
+            "MS-SSTP",
+            "vpn725171045.opengw.net:1338"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/SA.png",
+            "Saudi Arabia"
+        ],
+        [
+            "fing.opengw.net",
+            "188.54.10.63"
+        ],
+        [
+            "97 sessions",
+            "22 hours",
+            "Total 377,937 users"
+        ],
+        [
+            "21.91 Mbps",
+            "Ping: 80 ms",
+            "33,416.93 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 992",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=fing.opengw.net&ip=188.54.10.63&tcp=992&udp=0&sid=1798231204133&hid=26064311",
+            "OpenVPN",
+            "TCP: 992"
+        ],
+        [
+            "MS-SSTP",
+            "fing.opengw.net:992"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/MX.png",
+            "Mexico"
+        ],
+        [
+            "vpn246230397.opengw.net",
+            "177.239.89.181"
+        ],
+        [
+            "72 sessions",
+            "0 mins",
+            "Total 12,734 users"
+        ],
+        [
+            "133.29 Mbps",
+            "Ping: 58 ms",
+            "174.36 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1412",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn246230397.opengw.net&ip=177.239.89.181&tcp=1412&udp=0&sid=1798231204133&hid=27214733",
+            "OpenVPN",
+            "TCP: 1412"
+        ],
+        [
+            "MS-SSTP",
+            "vpn246230397.opengw.net:1412"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn494800987.opengw.net",
+            "42.148.209.16",
+            "(42-148-209-16.rev.home.ne.jp)"
+        ],
+        [
+            "10 sessions",
+            "0 mins",
+            "Total 158,780 users"
+        ],
+        [
+            "44.33 Mbps",
+            "Ping: 44 ms",
+            "7,476.88 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1390",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn494800987.opengw.net&ip=42.148.209.16&tcp=1390&udp=1380&sid=1798231204133&hid=20555911",
+            "OpenVPN",
+            "TCP: 1390",
+            "UDP: 1380"
+        ],
+        [
+            "MS-SSTP",
+            "vpn494800987.opengw.net:1390"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/UA.png",
+            "Ukraine"
+        ],
+        [
+            "vpn875984278.opengw.net",
+            "46.151.151.165"
+        ],
+        [
+            "0 sessions",
+            "0 mins",
+            "Total 374 users"
+        ],
+        [
+            "82.58 Mbps",
+            "Ping: 47 ms",
+            "6.22 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1368",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn875984278.opengw.net&ip=46.151.151.165&tcp=1368&udp=1195&sid=1798231204148&hid=23963450",
+            "OpenVPN",
+            "TCP: 1368",
+            "UDP: 1195"
+        ],
+        [
+            "MS-SSTP",
+            "vpn875984278.opengw.net:1368"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/RU.png",
+            "Russian Federation"
+        ],
+        [
+            "vpn325157905.opengw.net",
+            "85.15.87.34"
+        ],
+        [
+            "21 sessions",
+            "0 mins",
+            "Total 3,041 users"
+        ],
+        [
+            "89.93 Mbps",
+            "Ping: 121 ms",
+            "122.90 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1353",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn325157905.opengw.net&ip=85.15.87.34&tcp=1353&udp=1849&sid=1798231204148&hid=23788472",
+            "OpenVPN",
+            "TCP: 1353",
+            "UDP: 1849"
+        ],
+        [
+            "MS-SSTP",
+            "vpn325157905.opengw.net:1353"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/AE.png",
+            "United Arab Emirates"
+        ],
+        [
+            "vpn648195719.opengw.net",
+            "176.205.237.30"
+        ],
+        [
+            "3 sessions",
+            "0 mins",
+            "Total 536 users"
+        ],
+        [
+            "104.54 Mbps",
+            "Ping: -",
+            "57.67 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1295",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn648195719.opengw.net&ip=176.205.237.30&tcp=1295&udp=1632&sid=1798231204148&hid=24272237",
+            "OpenVPN",
+            "TCP: 1295",
+            "UDP: 1632"
+        ],
+        [
+            "MS-SSTP",
+            "vpn648195719.opengw.net:1295"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn359139820.opengw.net",
+            "221.45.83.65"
+        ],
+        [
+            "2 sessions",
+            "0 mins",
+            "Total 63,048 users"
+        ],
+        [
+            "962.58 Mbps",
+            "Ping: -",
+            "15,363.73 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1971",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn359139820.opengw.net&ip=221.45.83.65&tcp=1971&udp=1259&sid=1798231204148&hid=19152049",
+            "OpenVPN",
+            "TCP: 1971",
+            "UDP: 1259"
+        ],
+        [
+            "MS-SSTP",
+            "vpn359139820.opengw.net:1971"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn134976262.opengw.net",
+            "110.54.1.228",
+            "(110-54-1-228.ppp.bbiq.jp)"
+        ],
+        [
+            "32 sessions",
+            "11 days",
+            "Total 105,240 users"
+        ],
+        [
+            "44.40 Mbps",
+            "Ping: 19 ms",
+            "8,889.81 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1661",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn134976262.opengw.net&ip=110.54.1.228&tcp=1661&udp=1370&sid=1798231204148&hid=21997220",
+            "OpenVPN",
+            "TCP: 1661",
+            "UDP: 1370"
+        ],
+        [
+            "MS-SSTP",
+            "vpn134976262.opengw.net:1661"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/NL.png",
+            "Netherlands"
+        ],
+        [
+            "vpn234335461.opengw.net",
+            "193.7.203.190"
+        ],
+        [
+            "38 sessions",
+            "6 days",
+            "Total 0 users"
+        ],
+        [
+            "308.54 Mbps",
+            "Ping: 1 ms",
+            "0.00 GB",
             "Logging policy:",
             "2 Weeks"
         ],
@@ -3114,14 +2914,91 @@
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn801249850.opengw.net&ip=59.8.242.31&tcp=443&udp=1194&sid=1798211258096&hid=26461306",
+            "do_openvpn.aspx?fqdn=vpn234335461.opengw.net&ip=193.7.203.190&tcp=443&udp=1194&sid=1798231204148&hid=28021580",
             "OpenVPN",
             "TCP: 443",
             "UDP: 1194"
         ],
         [
             "MS-SSTP",
-            "vpn801249850.opengw.net"
+            "vpn234335461.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/HR.png",
+            "Croatia (LOCAL Name: Hrvatska)"
+        ],
+        [
+            "vpn981204829.opengw.net",
+            "150.40.105.12"
+        ],
+        [
+            "131 sessions",
+            "13 days",
+            "Total 105,695 users"
+        ],
+        [
+            "170.88 Mbps",
+            "Ping: 1 ms",
+            "6,033.28 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 443",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn981204829.opengw.net&ip=150.40.105.12&tcp=443&udp=1194&sid=1798231204148&hid=26607433",
+            "OpenVPN",
+            "TCP: 443",
+            "UDP: 1194"
+        ],
+        [
+            "MS-SSTP",
+            "vpn981204829.opengw.net"
+        ],
+        ""
+    ],
+    [
+        [
+            "..\/images\/flags\/JP.png",
+            "Japan"
+        ],
+        [
+            "vpn303361365.opengw.net",
+            "60.61.129.1"
+        ],
+        [
+            "5 sessions",
+            "12 days",
+            "Total 11,143 users"
+        ],
+        [
+            "121.69 Mbps",
+            "Ping: 17 ms",
+            "245.68 GB",
+            "Logging policy:",
+            "2 Weeks"
+        ],
+        [
+            "SSL-VPN",
+            "TCP: 1783",
+            "UDP: Supported"
+        ],
+        "",
+        [
+            "do_openvpn.aspx?fqdn=vpn303361365.opengw.net&ip=60.61.129.1&tcp=1783&udp=0&sid=1798231204148&hid=21677997",
+            "OpenVPN",
+            "TCP: 1783"
+        ],
+        [
+            "MS-SSTP",
+            "vpn303361365.opengw.net:1783"
         ],
         ""
     ],
@@ -3131,76 +3008,36 @@
             "Korea Republic of"
         ],
         [
-            "vpn895547941.opengw.net",
-            "222.100.135.168"
+            "vpn928731604.opengw.net",
+            "221.154.201.165"
         ],
         [
-            "22 sessions",
-            "0 mins",
-            "Total 12,735 users"
+            "38 sessions",
+            "46 days",
+            "Total 169,417 users"
         ],
         [
-            "425.40 Mbps",
-            "Ping: 31 ms",
-            "1,627.65 GB",
+            "247.04 Mbps",
+            "Ping: 29 ms",
+            "12,695.52 GB",
             "Logging policy:",
             "2 Weeks"
         ],
         [
             "SSL-VPN",
-            "TCP: 995",
+            "TCP: 1681",
             "UDP: Supported"
         ],
         "",
         [
-            "do_openvpn.aspx?fqdn=vpn895547941.opengw.net&ip=222.100.135.168&tcp=995&udp=1195&sid=1798211258096&hid=27484937",
+            "do_openvpn.aspx?fqdn=vpn928731604.opengw.net&ip=221.154.201.165&tcp=1681&udp=1776&sid=1798231204148&hid=22142407",
             "OpenVPN",
-            "TCP: 995",
-            "UDP: 1195"
+            "TCP: 1681",
+            "UDP: 1776"
         ],
         [
             "MS-SSTP",
-            "vpn895547941.opengw.net:995"
-        ],
-        ""
-    ],
-    [
-        [
-            "..\/images\/flags\/RU.png",
-            "Russian Federation"
-        ],
-        [
-            "vpn814872525.opengw.net",
-            "109.68.187.94",
-            "(static-109-68-187-94.tel.ru)"
-        ],
-        [
-            "0 sessions",
-            "2 days",
-            "Total 692 users"
-        ],
-        [
-            "0.00 Mbps",
-            "Ping: 21 ms",
-            "19.65 GB",
-            "Logging policy:",
-            "2 Weeks"
-        ],
-        [
-            "SSL-VPN",
-            "TCP: 1695",
-            "UDP: Supported"
-        ],
-        "",
-        [
-            "do_openvpn.aspx?fqdn=vpn814872525.opengw.net&ip=109.68.187.94&tcp=1695&udp=1372&sid=1798211258096&hid=27898186",
-            "OpenVPN",
-            "TCP: 1695",
-            "UDP: 1372"
-        ],
-        [
-            "MS-SSTP",
-            "vpn814872525.opengw.net:1695"
+            "vpn928731604.opengw.net:1681"
         ],
         ""
     ]
